@@ -57,3 +57,13 @@ Tehdyt tehtävät:
 
 - Tehtävä 1: 4p
 - Tehtävä 2: 10p
+
+### JS-moduuli 5
+
+https://users.metropolia.fi/~tonyrist/js-harjoitukset/mod05/
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 3p
+- Tehtävä 3: 7p
